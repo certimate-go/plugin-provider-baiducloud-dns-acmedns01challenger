@@ -1,4 +1,11 @@
 {
   "plugin.baiducloud-dns.name": "百度智能云 - 智能云解析 DNS",
-  "plugin.baiducloud-dns.description": "通过 百度智能云 - 智能云解析 DNS 完成 ACME DNS-01 验证。"
+  "plugin.baiducloud-dns.description": "通过 百度智能云 - 智能云解析 DNS 完成 ACME DNS-01 验证。",
+  "plugin.baiducloud-dns.access.name": "百度智能云",
+  "plugin.baiducloud-dns.access.accessKeyId.label": "百度智能云 AccessKeyID",
+  "plugin.baiducloud-dns.access.accessKeyId.placeholder": "请输入百度智能云 AccessKeyID",
+  "plugin.baiducloud-dns.access.accessKeyId.tooltip": "这是什么？请参阅 <a href=\"https://cloud.baidu.com/doc/Reference/s/jjwvz2e3p\" target=\"_blank\">https://cloud.baidu.com/doc/Reference/s/jjwvz2e3p</a>",
+  "plugin.baiducloud-dns.access.secretAccessKey.label": "百度智能云 SecretAccessKey",
+  "plugin.baiducloud-dns.access.secretAccessKey.placeholder": "请输入百度智能云 SecretAccessKey",
+  "plugin.baiducloud-dns.access.secretAccessKey.tooltip": "这是什么？请参阅 <a href=\"https://cloud.baidu.com/doc/Reference/s/jjwvz2e3p\" target=\"_blank\">https://cloud.baidu.com/doc/Reference/s/jjwvz2e3p</a>"
 }

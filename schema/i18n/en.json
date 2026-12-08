@@ -1,4 +1,11 @@
 {
   "plugin.baiducloud-dns.name": "Baidu Cloud - DNS",
-  "plugin.baiducloud-dns.description": "ACME DNS-01 via Baidu Cloud - DNS."
+  "plugin.baiducloud-dns.description": "ACME DNS-01 via Baidu Cloud - DNS.",
+  "plugin.baiducloud-dns.access.name": "Baidu Cloud",
+  "plugin.baiducloud-dns.access.accessKeyId.label": "Baidu Cloud AccessKeyID",
+  "plugin.baiducloud-dns.access.accessKeyId.placeholder": "Please enter Baidu Cloud AccessKeyID",
+  "plugin.baiducloud-dns.access.accessKeyId.tooltip": "For more information, see <a href=\"https://intl.cloud.baidu.com/doc/Reference/s/jjwvz2e3p-en\" target=\"_blank\">https://intl.cloud.baidu.com/doc/Reference/s/jjwvz2e3p-en</a>",
+  "plugin.baiducloud-dns.access.secretAccessKey.label": "Baidu Cloud SecretAccessKey",
+  "plugin.baiducloud-dns.access.secretAccessKey.placeholder": "Please enter Baidu Cloud SecretAccessKey",
+  "plugin.baiducloud-dns.access.secretAccessKey.tooltip": "For more information, see <a href=\"https://intl.cloud.baidu.com/doc/Reference/s/jjwvz2e3p-en\" target=\"_blank\">https://intl.cloud.baidu.com/doc/Reference/s/jjwvz2e3p-en</a>"
 }
